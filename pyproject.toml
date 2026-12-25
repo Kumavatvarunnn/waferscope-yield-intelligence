@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waferscope"
+version = "0.1.0"
+description = "Wafer defect classification and yield analytics workbench"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+keywords = [
+  "semiconductor", "wafer-map", "wafer-defect-detection", "yield-analysis", "spc",
+  "statistical-process-control", "wm-811k", "machine-learning", "plotly-dash",
+]
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "scipy>=1.12",
+  "scikit-learn>=1.5",
+  "plotly>=5.22",
+  "dash>=2.17",
+  "joblib>=1.4",
+  "pyarrow>=15",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.6"]
+
+[project.scripts]
+waferscope = "waferscope.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+waferscope = ["app/assets/*", "app/assets/fonts/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "NPY"]

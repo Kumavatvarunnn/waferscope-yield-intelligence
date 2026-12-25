@@ -1,0 +1,299 @@
+{
+  "dataset": "synthetic wafer corpus",
+  "provenance": "Synthetic data",
+  "warning": "Synthetic wafers only. These scores do not predict accuracy on real wafers.",
+  "seed": 0,
+  "versions": {
+    "waferscope": "0.1.0",
+    "scikit-learn": "1.10.0"
+  },
+  "train_wafers": 840,
+  "cv_macro_f1": {
+    "majority_class": 0.025730994152046785,
+    "logistic_regression": 0.9337432019568906,
+    "random_forest": 0.9403271399442973,
+    "gradient_boosting": 0.9323415262525576
+  },
+  "selected_model": "random_forest",
+  "test": {
+    "n_wafers": 285,
+    "n_lots": 57,
+    "accuracy": 0.9543859649122807,
+    "balanced_accuracy": 0.9611111111111111,
+    "macro_f1": 0.9553269014072924,
+    "macro_f1_ci95": [
+      0.9070127611191804,
+      0.9785309594578244
+    ],
+    "per_class": {
+      "Center": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 35
+      },
+      "Donut": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "Edge-Loc": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 20
+      },
+      "Edge-Ring": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 35
+      },
+      "Loc": {
+        "precision": 0.9230769230769231,
+        "recall": 0.9,
+        "f1": 0.9113924050632911,
+        "support": 40
+      },
+      "Near-full": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 45
+      },
+      "Random": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 35
+      },
+      "Scratch": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8,
+        "f1": 0.8421052631578947,
+        "support": 40
+      },
+      "none": {
+        "precision": 0.76,
+        "recall": 0.95,
+        "f1": 0.8444444444444444,
+        "support": 20
+      }
+    },
+    "classes": [
+      "Center",
+      "Donut",
+      "Edge-Loc",
+      "Edge-Ring",
+      "Loc",
+      "Near-full",
+      "Random",
+      "Scratch",
+      "none"
+    ],
+    "confusion_matrix": [
+      [
+        35,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        35,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        45,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        32,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        19
+      ]
+    ],
+    "coverage_curve": [
+      {
+        "threshold": 0.0,
+        "coverage": 1.0,
+        "accuracy": 0.9543859649122807
+      },
+      {
+        "threshold": 0.05,
+        "coverage": 1.0,
+        "accuracy": 0.9543859649122807
+      },
+      {
+        "threshold": 0.1,
+        "coverage": 1.0,
+        "accuracy": 0.9543859649122807
+      },
+      {
+        "threshold": 0.15,
+        "coverage": 1.0,
+        "accuracy": 0.9543859649122807
+      },
+      {
+        "threshold": 0.2,
+        "coverage": 1.0,
+        "accuracy": 0.9543859649122807
+      },
+      {
+        "threshold": 0.25,
+        "coverage": 1.0,
+        "accuracy": 0.9543859649122807
+      },
+      {
+        "threshold": 0.3,
+        "coverage": 1.0,
+        "accuracy": 0.9543859649122807
+      },
+      {
+        "threshold": 0.35,
+        "coverage": 0.9929824561403509,
+        "accuracy": 0.9540636042402827
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.9859649122807017,
+        "accuracy": 0.9572953736654805
+      },
+      {
+        "threshold": 0.45,
+        "coverage": 0.9824561403508771,
+        "accuracy": 0.9571428571428572
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.9578947368421052,
+        "accuracy": 0.9633699633699634
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.9157894736842105,
+        "accuracy": 0.9808429118773946
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.8807017543859649,
+        "accuracy": 0.9840637450199203
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.8421052631578947,
+        "accuracy": 0.9833333333333333
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.8140350877192982,
+        "accuracy": 0.9913793103448276
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.7719298245614035,
+        "accuracy": 0.990909090909091
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.7192982456140351,
+        "accuracy": 0.9951219512195122
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.6736842105263158,
+        "accuracy": 0.9947916666666666
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.5754385964912281,
+        "accuracy": 1.0
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.43859649122807015,
+        "accuracy": 1.0
+      }
+    ]
+  }
+}

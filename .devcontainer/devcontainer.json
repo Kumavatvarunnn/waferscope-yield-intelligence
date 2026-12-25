@@ -1,0 +1,8 @@
+{
+  "name": "WaferScope",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
+  "postCreateCommand": "pip install -e '.[dev]'",
+  "postAttachCommand": "waferscope app",
+  "forwardPorts": [8050],
+  "portsAttributes": { "8050": { "label": "WaferScope", "onAutoForward": "openPreview" } }
+}

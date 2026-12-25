@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Datasets and trained models are never committed (see docs/DATASET.md)
+/data/
+*.pkl
+*.parquet
+*.npz
+*.joblib
+*.zip
+
+# Private notes stay private
+/private/
+*.pdf

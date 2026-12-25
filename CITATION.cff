@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "WaferScope: wafer defect and yield analytics workbench"
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+repository-code: "https://github.com/Kumavatvarunnn/waferscope-yield-intelligence"
+authors:
+  - alias: Kumavatvarunnn
+keywords: [semiconductor, wafer map, yield analysis, statistical process control, WM-811K]
